@@ -29,3 +29,7 @@ Membuat Aplikasi CRUD menggunakan Codeigniter 4
 ![image](https://user-images.githubusercontent.com/62319241/87877819-aa11d300-ca0a-11ea-988a-8f7f9741ba03.png)
 
 6. Dan, menambahkan class view pada folder app/views/barang/view.php
+
+![image](https://user-images.githubusercontent.com/62319241/87877851-e0e7e900-ca0a-11ea-983f-25cf30f0b9be.png)
+
+7. Menambahkan class barang pada folder app/controllers/Barang.php
