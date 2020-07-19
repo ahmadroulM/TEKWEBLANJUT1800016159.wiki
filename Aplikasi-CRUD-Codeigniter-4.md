@@ -45,3 +45,7 @@ Membuat Aplikasi CRUD menggunakan Codeigniter 4
 ![image](https://user-images.githubusercontent.com/62319241/87877998-b6e2f680-ca0b-11ea-9daa-244ec64ef713.png)
 
 10. Menambahkan script pada class navbar pada folder app/views/navbar.php 
+
+![image](https://user-images.githubusercontent.com/62319241/87878037-fd385580-ca0b-11ea-8945-a1ea9e876c63.png)
+
+11. Menambahkan script pada class validation pada folder app/config/validation.php
