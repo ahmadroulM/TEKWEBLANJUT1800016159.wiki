@@ -56,4 +56,9 @@ Membuat Aplikasi CRUD menggunakan Codeigniter 4
 
 ![image](https://user-images.githubusercontent.com/62319241/87878127-8780b980-ca0c-11ea-9cf7-7b69ccac9c22.png)
 
+![image](https://user-images.githubusercontent.com/62319241/87878169-d3cbf980-ca0c-11ea-8cd5-db65042c4351.png)
+
 13. Kemudian, Tampilan Data User
+
+
+14. 
