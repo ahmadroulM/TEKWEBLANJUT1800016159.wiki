@@ -49,3 +49,7 @@ Membuat Aplikasi CRUD menggunakan Codeigniter 4
 ![image](https://user-images.githubusercontent.com/62319241/87878037-fd385580-ca0b-11ea-8945-a1ea9e876c63.png)
 
 11. Menambahkan script pada class validation pada folder app/config/validation.php
+
+![image](https://user-images.githubusercontent.com/62319241/87878060-2658e600-ca0c-11ea-900a-0fde297da932.png)
+
+12. Maka, berikut adalah Tampilan Form Login
