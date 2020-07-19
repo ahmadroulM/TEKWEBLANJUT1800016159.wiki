@@ -70,8 +70,12 @@ Membuat Aplikasi CRUD menggunakan Codeigniter 4
 
 ![image](https://user-images.githubusercontent.com/62319241/87878364-f1e62980-ca0d-11ea-882f-6c3411dad788.png)
 
-16. Maka, Tampilan Update User
+16. Lalu, Tampilan Update User
 
 ![image](https://user-images.githubusercontent.com/62319241/87878550-1e4e7580-ca0f-11ea-82ec-f0b2f4734a4e.png)
 
-17. Tampilan Delete Data User
+17. Maka, Tampilan Delete Data User
+
+![image](https://user-images.githubusercontent.com/62319241/87878602-7f764900-ca0f-11ea-9f18-b91904e9a60f.png)
+
+![image](https://user-images.githubusercontent.com/62319241/87878628-ad5b8d80-ca0f-11ea-9875-63c805f2577b.png)
