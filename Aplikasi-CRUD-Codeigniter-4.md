@@ -7,5 +7,13 @@ Kelas Tekweb Lanjut : B
 Kelas Praktikum : E
 
 Membuat Aplikasi CRUD menggunakan Codeigniter 4
+1. Pertama membuka XAMPP lalu nyalakan APACHE dan MYSQL
 
-1. Pertama, Membuat Database dengan nama tabel barang
+![image](https://user-images.githubusercontent.com/62319241/87877584-6074b880-ca09-11ea-9150-ae9193b9e682.png)
+
+
+2. Selanjutnya, Membuat Database dengan nama tabel barang
+
+![image](https://user-images.githubusercontent.com/62319241/87877629-8f8b2a00-ca09-11ea-9a07-bdeff81174d8.png)
+
+3. Setelah itu, menambahkan class create pada folder app/views/barang/create.php
